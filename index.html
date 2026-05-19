@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Snake — Play & Share</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <h1 class="title">Snake</h1>
+        <div class="score">Score: <span id="score">0</span></div>
+      </header>
+
+      <main class="game-area">
+        <canvas id="gameCanvas"></canvas>
+        <div class="controls-hint">Use arrows or swipe to play</div>
+      </main>
+
+      <footer class="footer">
+        <button id="restartBtn" class="btn">Restart</button>
+      </footer>
+
+      <div id="nameModal" class="modal">
+        <div class="modal-card">
+          <h2>Enter your name</h2>
+          <input id="playerName" type="text" placeholder="Player" maxlength="20" />
+          <div class="modal-actions">
+            <button id="startBtn" class="btn primary">Start Game</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="gameOverModal" class="modal hidden">
+        <div class="modal-card">
+          <h2>Game Over</h2>
+          <p id="finalMsg">You scored <span id="finalScore">0</span></p>
+          <div class="modal-actions">
+            <button id="shareBtn" class="btn">Share</button>
+            <button id="copyBtn" class="btn">Copy Score</button>
+            <button id="closeBtn" class="btn primary">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

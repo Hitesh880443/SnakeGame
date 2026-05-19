@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.yarn/
+.pnpm-debug.log*
+.pnpm/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build output
+dist/
+build/
+coverage/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Generated files
+*.local
+
+# OS files
+Thumbs.db
+ehthumbs.db
+
+# Other
+*.zip
+*.tar.gz
+*.rar
+*.7z
